@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+tmp_trainer/
+
+models/urgency_model/
+models/urgency_transformer/
+
+# Keep the restructured grievance classifier models in Git
